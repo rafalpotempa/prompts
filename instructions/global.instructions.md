@@ -34,3 +34,7 @@ applyTo: "**"
 # Tools
 - Don't run long checks/tests/tools/scripts like end-to-end tests, search, compilation, linting, on your own. Ask first.
 - Don't commit anything yourself.
+
+
+# OS
+- When changing config on Omarchy, remember to put synchronize them in the rafalpotempa/dotfiles repo.
