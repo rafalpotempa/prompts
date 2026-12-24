@@ -21,6 +21,7 @@ applyTo: "**"
 
 
 # Coding
+- Prefer 4 spaces for indentation.
 - Python: 
   - follow PEP 8, 
   - use type hints on new functions, prefer `pathlib` over `os.path`
